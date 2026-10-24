@@ -2,9 +2,9 @@
 # SITE SETTINGS
 # =========================
 
-title: "Andrea Stanic"
+title: "Andrea Stanić"
 subtitle: "Business Analytics Portfolio"
-name: "Andrea Stanic"
+name: "Andrea Stanić"
 
 description: >
   MS in Business Analytics student at California State University San Marcos
@@ -31,7 +31,7 @@ minimal_mistakes_skin: "default"
 # =========================
 
 author:
-  name: "Andrea Stanic"
+  name: "Andrea Stanić"
   avatar: "/assets/img/logo.png"
   bio: >
     MS in Business Analytics student at California State University San Marcos
