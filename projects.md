@@ -7,7 +7,18 @@ author_profile: true
 
 # Business Analytics Projects
 
-This page highlights selected projects and analytical work completed during my **MS in Business Analytics at California State University San Marcos**.
+This page highlights selected projects and analytical work completed during my **MS in Business Analytics at California State University San Marcos**.  
+
+## Creating GitHub Pages E-portfolio  
+
+Created and customized a portfolio using the GitHub Pages minimal mistakes theme. [View the full project documentation here](/github-portfolio-guide.md/)
+
+### Skills applied  
+
+- Python coding  
+- Git and GitHub application  
+- Markdown  
+- Jekyll themes
 
 ## Quality Improvement and Defect Analysis
 

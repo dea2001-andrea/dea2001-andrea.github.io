@@ -1,7 +1,6 @@
 ---
 layout: single
 title: "Creating My GitHub Pages E-Portfolio"
-permalink: /github-portfolio-guide/
 author_profile: true
 ---
 
