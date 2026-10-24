@@ -221,7 +221,7 @@ The final website is a great place to continue adding my Business Analytics proj
 
 ## References  
 
-1. MIT Technology Licensing Office. “Exploring the MIT Open Source License: A Comprehensive Guide.” Retrieved October 23rd, 2026. https://tlo.mit.edu/understand-ip/exploring-mit-open-source-license-comprehensive-guide 
-2. GitHub Pages. “Minimal theme.” Retrieved October 24th, 2026. https://github.com/pages-themes/minimal  
-3. Minimal Mistakes. “Minimal Mistakes Jekyll Theme.” Retrieved October 24th, 2026. https://github.com/mmistakes/minimal-mistakes  
-4. Minimal Mistakes. “Quick-Start Guide.” Retrieved October 24th, 2026. https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
+1. MIT Technology Licensing Office. “Exploring the MIT Open Source License: A Comprehensive Guide.” Retrieved October 23rd, 2026. [link](https://tlo.mit.edu/understand-ip/exploring-mit-open-source-license-comprehensive-guide)
+2. GitHub Pages. “Minimal theme.” Retrieved October 24th, 2026. [link](https://github.com/pages-themes/minimal)
+3. Minimal Mistakes. “Minimal Mistakes Jekyll Theme.” Retrieved October 24th, 2026. [link](https://github.com/mmistakes/minimal-mistakes)
+4. Minimal Mistakes. “Quick-Start Guide.” Retrieved October 24th, 2026. [link](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/)
