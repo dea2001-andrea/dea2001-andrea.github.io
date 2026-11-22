@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Creating My GitHub Pages E-Portfolio"
+permalink: /github-portfolio-guide/
 author_profile: true
 ---
 
@@ -45,7 +46,7 @@ I downloaded the minimal theme from the [provided link](https://github.com/pages
 ### - Adding the theme files to my repository  
 
 After extracting the theme files, I copied the files and folders in to my local GitHub Pages repository. This was the original structure of the minimal theme files:  
-![Minimal theme files in VSCode](assets/img/instruction_screenshots/minimal-theme-files.png)  
+![Minimal theme files in VSCode](/assets/img/instruction_screenshots/minimal-theme-files.png)  
 
 After attempting to push first changes, I was faced with errors. I removed the **Gemfile**, **jekyll-theme-minimal.gemspec**, and **.github/workflows/ci.yaml** because they were intended for developing and testing the Minimal theme. The Gemfile and .gemspec caused a GitHub Pages dependency warning stating that the github-pages gem could not satisfy the required dependencies, while the CI workflow caused a “Permission denied” error when it tried to run the theme’s testing scripts.  
 
@@ -68,7 +69,7 @@ The minimal theme included a default logo image. I replaced that image with my o
 
 The minimal theme default logo image was stored in the **assets** file. I removed the logo, and added my own picture to the file, which I saved as **logo.png** as this name of the file was already referenced in the  **_config.yml**.  
 
-![Assets folder](assets/img/instruction_screenshots/assets-screenshot.png)  ![Configuration in _config.yml](assets/img/instruction_screenshots/config4logo.png)  
+![Assets folder](/assets/img/instruction_screenshots/assets-screenshot.png)  ![Configuration in _config.yml](/assets/img/instruction_screenshots/config4logo.png)  
 
 If the file for my picture had a different name, I would have had to replace it in the **_config.yml** logo section. 
 
@@ -170,7 +171,7 @@ main:
     url: /resume/  
 
 This created the necessary navigation menu at the top of the website:  
-![Navigation Menu](assets/img/instruction_screenshots/nav_menu.png)
+![Navigation Menu](/assets/img/instruction_screenshots/nav_menu.png)
 
 ## 9. Creating the portfolio pages  
 
@@ -184,13 +185,13 @@ I created a new markdown file **projects.md** to hiliight my Business Analytics 
 
 This page is meant to show how I have applied the concepts I have learned during my graduate studies, and contains the same informtion as the projects section in the old index file.   
 
-![Projects page](assets/img/instruction_screenshots/projects.png)  
+![Projects page](/assets/img/instruction_screenshots/projects.png)  
 
 ### - Resume page  
 
 I created another markdown file to edit my resume page. The resume section on my website is where my professional and academic background can be seen. 
 
-![Resume page](assets/img/instruction_screenshots/resume.png)  
+![Resume page](/assets/img/instruction_screenshots/resume.png)  
 
 ## 10. Testing the minimal mistakes theme  
 
@@ -198,7 +199,7 @@ I temporarily configured the GitHub pages to publish from minimal-mistakes branc
 
 I did that by opening my repository on GitHub, navigating to the settings, then to pqges, and then in **build and deployment** *branch* section I selected minimal-mistakes branch from the dropdown menu. 
 
-![MM testing](assets/img/instruction_screenshots/mmtest.png)  
+![MM testing](/assets/img/instruction_screenshots/mmtest.png)  
 
 Testing this I discovered that my _data folder was only in  my VSCode folder structure, but not pushed to my GitHub repository, so the layout was not working. After fixing this, the brances could be merged. 
 
@@ -210,7 +211,7 @@ Finally, I used **git puh** to update the merge on GitHub too, and trigger GitHu
 
 The final website has my main information, Title, profile picture, and projects and resume page.   
 
-![Homepage](assets/img/instruction_screenshots/homepage.png)  
+![Homepage](/assets/img/instruction_screenshots/homepage.png)  
 
 ## Conclusion  
 

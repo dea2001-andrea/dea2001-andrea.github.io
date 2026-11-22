@@ -40,4 +40,7 @@ I am especially interested in using analytics to identify patterns, improve busi
 
 You can explore some of my academic and analytical work on the [Projects](/projects/) page.
 
+- [OM 620 Assignments – Data Cleaning and Safety Stock](/om620-assignments/)
+- [Creating My GitHub Pages E-Portfolio](/github-portfolio-guide/)
+
 For more information about my education and professional experience, visit my [Resume](/resume/).
