@@ -10,4 +10,5 @@ created for my MS in Business Analytics at CSUSM.
 - `projects.md` – projects overview
 - `resume.md` – resume
 - `github-portfolio-guide.md` – how I built this site (Milestone I)
-- `om620-assignments.md` – OM620 data cleaning and safety stock assignments
+- `safety-stock-calculation.md` – Safety Stock Calculation (OM 620)
+- `om621-assignments.md` – Transportation Cost Estimation and Forecasting (OM 621)
